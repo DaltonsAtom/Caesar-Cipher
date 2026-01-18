@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# PyInstaller Build Artifacts (Do not upload these!)
+build/
+dist/
+*.spec
+
+# IDE settings
+.idea/
+.vscode/
+.DS_Store
